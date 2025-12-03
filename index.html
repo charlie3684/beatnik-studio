@@ -1,0 +1,51 @@
+<HTML>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatnik Music Studio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #000;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        .logo {
+            width: 200px;
+            margin-bottom: 48px;
+        }
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        a {
+            display: block;
+            background: #000;
+            border: 2px solid #333;
+            color: #e7ce4a;
+            padding: 16px 48px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        a:hover {
+            border-color: #e7ce4a;
+            background: #111;
+        }
+    </style>
+</head>
+<body>
+    <img src="images/beatnik-spotlogo.png" alt="Beatnik" class="logo">
+    <div class="buttons">
+        <a href="music-studio-advanced.html">Music Studio Advanced</a>
+        <a href="music-studio-classic.html">Music Studio Classic</a>
+    </div>
+</body>
+</HTML>

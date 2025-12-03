@@ -1,0 +1,37 @@
+CMakeFiles/beatnik.dir/Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/GenOutput.c.o: \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/GenOutput.c \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/GenSnd.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/bits/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/compat/math.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/math.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/X_API.h \
+  /Users/mbpro/code9/beatnik-web-sdk/../miniBAE-zefie/minibae/src/BAE_Source/Platform/BAEBuildOptions_ANSI.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/pthread.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/sched.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/compat/time.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/time.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/stddef.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stddef.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_header_macro.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_ptrdiff_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_size_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_wchar_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_null.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_offsetof.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/X_PackStructures.h \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/X_UnpackStructures.h \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/GenPriv.h \
+  /Users/mbpro/code9/beatnik-web-sdk/../miniBAE-zefie/minibae/src/BAE_Source/Platform/BAE_API.h \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/X_Assert.h

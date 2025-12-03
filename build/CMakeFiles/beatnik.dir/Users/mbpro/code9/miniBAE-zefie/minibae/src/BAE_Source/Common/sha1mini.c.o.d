@@ -1,0 +1,21 @@
+CMakeFiles/beatnik.dir/Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/sha1mini.c.o: \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/sha1mini.c \
+  /Users/mbpro/code9/miniBAE-zefie/minibae/src/BAE_Source/Common/sha1mini.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/stddef.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stddef.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_header_macro.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_ptrdiff_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_size_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_wchar_t.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_null.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/__stddef_offsetof.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/lib/clang/22/include/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/bits/stdint.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
+  /Users/mbpro/code9/beatnik-web-sdk/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h

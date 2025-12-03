@@ -1,0 +1,3 @@
+/Users/mbpro/code9/beatnik-web-sdk/build/CMakeFiles/beatnik.dir
+/Users/mbpro/code9/beatnik-web-sdk/build/CMakeFiles/edit_cache.dir
+/Users/mbpro/code9/beatnik-web-sdk/build/CMakeFiles/rebuild_cache.dir

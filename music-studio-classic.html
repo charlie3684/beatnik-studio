@@ -1,0 +1,123 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatnik Music Studio - Classic</title>
+    <link rel="stylesheet" href="css/music-studio-classic.css">
+</head>
+<body>
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <div class="click-to-start" id="clickToStart">
+        <div class="click-to-start-content">
+            <img src="images/webtvlogo_static.gif" alt="Beatnik" width="94" height="75">
+            <div class="click-text">Click anywhere to start</div>
+            <div class="click-subtext">Beatnik Music Studio</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <img class="logo" id="studioLogo" src="images/webtvlogo_static.gif" alt="Beatnik" width="94" height="75" title="Beatnik jingle">
+            <div class="header-text">
+                <p>Beatnik provides a complete Music Studio in your browser.</p>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <div class="status-dot" id="statusDot"></div>
+            <span id="statusText">Initializing...</span>
+            <a href="music-studio-advanced.html?autostart=1" class="toggle-studio" id="toggleStudio">Change Song</a>
+        </div>
+
+        <div class="soundbank-select">
+            <label>Soundbank:</label>
+            <select id="soundbankSelect">
+                <option value="soundbanks/patches-wtv-uncompressed.hsb" selected>WebTV Plus Uncompressed (1.1 MB)</option>
+                <option value="soundbanks/minibae-wtv_5-17-96.hsb">WebTV Classic Bootrom (375 KB)</option>
+                <option value="soundbanks/patchesp.hsb">Beatnik Pro v3.0.0 (7.3 MB)</option>
+                <option value="soundbanks/danger-hiptop.hsb">T-Mobile Sidekick</option>
+            </select>
+        </div>
+
+        <div class="panel">
+            <div class="lead-section">
+                <img class="tell-me-img" id="tellMeImg" src="images/tell-me-about.gif" alt="Tell me about your childhood" title="Click to load a different song" width="160" height="119">
+                <div class="lead-instruments" id="leadInstruments">
+                    <div class="lead-option selected" data-lead="0">
+                        <input type="radio" name="lead" checked>
+                        <img src="images/trombone.gif" alt="Original" title="Original (Trombone)" width="88" height="77">
+                    </div>
+                    <div class="lead-option" data-lead="1">
+                        <input type="radio" name="lead">
+                        <img src="images/accordion.gif" alt="Accordion" title="Accordion" width="88" height="77">
+                    </div>
+                    <div class="lead-option" data-lead="2">
+                        <input type="radio" name="lead">
+                        <img src="images/piano.gif" alt="Piano" title="Piano" width="88" height="77">
+                    </div>
+                    <div class="lead-option" data-lead="3">
+                        <input type="radio" name="lead">
+                        <img src="images/flute.gif" alt="Flute" title="Flute" width="88" height="77">
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-grid">
+                <div class="control-buttons">
+                    <div class="button-grid">
+                        <button class="ctrl-btn" id="btnUpThird" onclick="upAThird()">Up a Third</button>
+                        <button class="ctrl-btn" id="btnTempoUp" onclick="tempoUp()">Tempo Up</button>
+                        <button class="ctrl-btn" id="btnVolUp" onclick="volumeUp()">Volume Up</button>
+                        <button class="ctrl-btn" id="btnDownFifth" onclick="downAFifth()">Down a Fifth</button>
+                        <button class="ctrl-btn" id="btnTempoDown" onclick="tempoDown()">Tempo Down</button>
+                        <button class="ctrl-btn" id="btnVolDown" onclick="volumeDown()">Volume Down</button>
+                        <button class="ctrl-btn" id="btnUpOctave" onclick="upAnOctave()">Up an Octave</button>
+                        <div class="echo-control">
+                            <button class="ctrl-btn" id="btnEchoMute" onclick="toggleEchoMute()">Echo Mute</button>
+                            <input type="checkbox" id="echoCheckbox">
+                        </div>
+                        <button class="ctrl-btn" id="btnReset" onclick="resetMusic()">Reset</button>
+                    </div>
+                    <div class="audioscope" id="audioscope">
+                        <canvas id="audioscopeCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="track-controls">
+                    <div class="track-row">
+                        <span class="track-label">Lead</span>
+                        <button class="ctrl-btn track-btn" id="leadSoloBtn" onclick="toggleSolo('lead')">Solo <input type="checkbox" id="leadSoloCheck"></button>
+                        <button class="ctrl-btn track-btn" id="leadMuteBtn" onclick="toggleMute('lead')">Mute <input type="checkbox" id="leadMuteCheck"></button>
+                    </div>
+                    <div class="track-row">
+                        <span class="track-label">Bass</span>
+                        <button class="ctrl-btn track-btn" id="bassSoloBtn" onclick="toggleSolo('bass')">Solo <input type="checkbox" id="bassSoloCheck"></button>
+                        <button class="ctrl-btn track-btn" id="bassMuteBtn" onclick="toggleMute('bass')">Mute <input type="checkbox" id="bassMuteCheck"></button>
+                    </div>
+                    <div class="track-row">
+                        <span class="track-label">Rhythm</span>
+                        <button class="ctrl-btn track-btn" id="rhythmSoloBtn" onclick="toggleSolo('rhythm')">Solo <input type="checkbox" id="rhythmSoloCheck"></button>
+                        <button class="ctrl-btn track-btn" id="rhythmMuteBtn" onclick="toggleMute('rhythm')">Mute <input type="checkbox" id="rhythmMuteCheck"></button>
+                    </div>
+                    <div class="track-row">
+                        <span class="track-label">Beat</span>
+                        <button class="ctrl-btn track-btn" id="beatSoloBtn" onclick="toggleSolo('beat')">Solo <input type="checkbox" id="beatSoloCheck"></button>
+                        <button class="ctrl-btn track-btn" id="beatMuteBtn" onclick="toggleMute('beat')">Mute <input type="checkbox" id="beatMuteCheck"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            Beatnik Studio - Powered by <a href="https://github.com/zefie/miniBAE" target="_blank">zefie miniBAE</a> / webcd
+        </footer>
+    </div>
+
+    <script src="build/beatnik.js"></script>
+    <script src="src/beatnik.js"></script>
+    <script src="js/music-studio-classic.js"></script>
+</body>
+</html>
