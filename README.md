@@ -2,6 +2,10 @@
 
 Web-based MIDI/RMF player powered by [zefie miniBAE](https://github.com/zefie/miniBAE) compiled to WebAssembly.
 
+![Music Studio Advanced](images/beatnik-studio-advanced.png)
+
+![Music Studio Classic](images/beatnik-studio-classic.png)
+
 ## Running
 
 ```bash
