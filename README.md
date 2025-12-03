@@ -26,15 +26,20 @@ Open http://localhost:8099
 ├── index.html                  Landing page
 ├── music-studio-advanced.html  A/B comparison studio
 ├── music-studio-classic.html   Classic studio
+├── CMakeLists.txt              Emscripten build config
 ├── css/
 │   ├── music-studio-advanced.css
 │   └── music-studio-classic.css
 ├── js/
 │   ├── music-studio-advanced.js
 │   └── music-studio-classic.js
+├── src/
+│   ├── beatnik.js              JavaScript BeatnikPlayer API
+│   ├── bae_wasm_api.c          WASM exports (BAE_WASM_* functions)
+│   └── bae_platform_wasm.c     Platform abstraction for WASM
 ├── build/
-│   ├── beatnik.js              Emscripten glue
-│   └── beatnik.wasm            miniBAE engine
+│   ├── beatnik.js              Emscripten glue (compiled)
+│   └── beatnik.wasm            miniBAE engine (compiled)
 ├── soundbanks/                 .hsb patch banks
 ├── rmf/                        RMF song files
 ├── mid/                        MIDI song files
