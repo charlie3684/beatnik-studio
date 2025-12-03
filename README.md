@@ -64,6 +64,16 @@ emcmake cmake ..
 emmake make
 ```
 
+## History
+
+Originally created by Steve Hales and Jim Nitchals at Halestorm/Igor Labs, miniBAE evolved through several companies including Beatnik and Danger. The audio engine powered everything from web browser plugins to mobile devices, demonstrating its versatility and reliability.
+
+The project has been modernized with contemporary build systems, updated dependencies, and new features while maintaining compatibility with the original API.
+
 ## Credits
 
 Powered by [zefie miniBAE](https://github.com/zefie/miniBAE) / webcd
+
+## License
+
+BSD 3-Clause License - See [LICENSE](LICENSE) for details.
