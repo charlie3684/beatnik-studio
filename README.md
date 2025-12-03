@@ -1,4 +1,4 @@
-# Beatnik Music Studio
+# Beatnik RMF / MIDI Music Studio
 
 Web-based MIDI/RMF player powered by [zefie miniBAE](https://github.com/zefie/miniBAE) compiled to WebAssembly.
 
